@@ -469,7 +469,11 @@
     "rss": "Subscribe via RSS",
     "fallbackNotice": "This article is only in Czech for now.",
     "publishedLabel": "Published",
-    "todoDraftNotice": "Draft. Not shown in production."
+    "todoDraftNotice": "Draft. Not shown in production.",
+    "tocTitle": "In this article",
+    "authorNote": "Author note, not shown on the site",
+    "endNote": "Want to talk it through, or do you solve it differently? Message me on",
+    "nextArticle": "Next article"
   },
   "projects": {
     "title": "Projects",

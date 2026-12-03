@@ -469,7 +469,11 @@
     "rss": "Odebírat přes RSS",
     "fallbackNotice": "Tenhle článek je zatím jen česky.",
     "publishedLabel": "Publikováno",
-    "todoDraftNotice": "Koncept. Na produkci se neukazuje."
+    "todoDraftNotice": "Koncept. Na produkci se neukazuje.",
+    "tocTitle": "V článku se dozvíte",
+    "authorNote": "Poznámka pro autora, na webu se neukáže",
+    "endNote": "Chcete to probrat, nebo to řešíte u sebe jinak? Napište mi na",
+    "nextArticle": "Další článek"
   },
   "projects": {
     "title": "Projekty",

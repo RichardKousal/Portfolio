@@ -57,7 +57,7 @@ export default function ArticleCard({ article }: { article: ArticleCardData }) {
         )}
       </h3>
 
-      <p className="mt-2 flex-1 leading-relaxed text-muted">{article.excerpt}</p>
+      <p className="mt-2 line-clamp-3 flex-1 leading-relaxed text-muted">{article.excerpt}</p>
 
       <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
         <time dateTime={article.dateISO}>{article.dateLabel}</time>
