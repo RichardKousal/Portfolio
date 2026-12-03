@@ -1,0 +1,11 @@
+# Plán vydání článků. Každé ráno v 7:00 ho čte úloha „Portfolio-Vydani“ (scripts/vydat-podle-planu.ps1).
+# Vydá všechny články s datem <= dnes, které v repu ještě nemají status: published.
+# Datum = den LinkedIn postu (post vychází v 9:00, odkaz na článek jde do 1. komentáře).
+# Schválil Richard 3. 12. 2026. Řádek smazat nebo zakomentovat = článek nevyjde.
+2026-12-08 qa-brain mapa-aplikace zatezovy-test-bez-technickych-slov
+2026-12-15 qa-risk-registr-rizik
+2026-12-22 geo-male-ubytovani
+2027-01-05 podstrcena-chyba-verdikt-verit
+2027-01-12 zmrazene-testy-regrese
+2027-01-19 pomocnik-pro-apartmany
+2027-02-02 firemni-styl-testy-od-ai
