@@ -34,15 +34,15 @@
   },
   "professional": {
     "hero": {
-      "subtitle": "QA Lead · 6 let v testování · Playwright, Cypress, k6 · Pomáhám týmům testovat rychleji s AI",
+      "subtitle": "QA Lead · AI agenti, kteří píšou Playwright testy · Testování AI a LLM systémů · 6 let v QA · Playwright, Cypress, k6",
       "btnLinkedIn": "LinkedIn",
       "btnContact": "Napiš mi",
       "btnDownloadCV": "Stáhnout CV"
     },
     "summary": [
       "V testování softwaru se pohybuju šest let. Kromě manuálního testování se většinu času věnuju automatizaci v Playwrightu a Cypressu a výkonnostním testům. Vedu taky lidi. Baví mě pomáhat testerům růst se mnou, učit se nové věci a společně se domlouvat na dobré praxi.",
-      "AI byla přirozený další krok. Všechno, co o testování vím, jsem převedl do práce s AI. Stavím agenty, kteří navrhují testovací scénáře a píšou Playwright testy, a já rozhoduju, co z toho jde do projektu. Jsem díky tomu mnohem rychlejší a pořád hlídám jednu věc: dá se testům od AI věřit? Zelený test, který nic nekontroluje, se nepočítá.",
-      "Vedu QA: strategie testování, standardy kvality a mentoring testerů. Automatizuju testy v Playwrightu a TypeScriptu (dřív i v Cypressu), API i UI, napojené na CI/CD. Dělám výkonnostní a zátěžové testy v k6. A nastavuju AI v testování tak, aby týmy ověřovaly rychleji a neztratily přitom kontrolu.",
+      "AI byla přirozený další krok. Všechno, co o testování vím, jsem převedl do práce s AI. Každý den pracuju s Claude Code a GitHub Copilotem a stavím AI agenty, kteří si zmapují aplikaci, navrhnou rizika a scénáře a napíšou Playwright testy. Co z toho jde do projektu, rozhoduju já. Jsem díky tomu mnohem rychlejší a pořád hlídám jednu věc: dá se testům od AI věřit? Zelený test, který nic nekontroluje, se nepočítá.",
+      "Vedu QA: strategie testování, standardy kvality a mentoring testerů. Automatizuju testy v Playwrightu a TypeScriptu (dřív i v Cypressu), API i UI, napojené na CI/CD. Dělám výkonnostní a zátěžové testy v k6. Nastavuju AI v testování tak, aby týmy ověřovaly rychleji a neztratily přitom kontrolu. A testuju i samotné AI funkce a agenty: nedeterministické výstupy, evaly a guardraily.",
       "Než jsem přešel do QA, dělal jsem obchod a vedl malou firmu. Domluvím se proto s klienty i s byznysem, nejen s vývojáři. Pracuju na dálku z Krkonoš, kde taky vedu náš rodinný penzion. Jestli se váš tým zasekl s testováním nebo chcete nastavit AI, abyste ověřovali rychleji, klidně mi napište."
     ],
     "experience": {
