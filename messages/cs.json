@@ -34,16 +34,16 @@
   },
   "professional": {
     "hero": {
-      "subtitle": "QA Lead · Automatizace testů s AI · Testování AI agentů a LLM systémů · Playwright + TypeScript · k6",
+      "subtitle": "QA Lead · AI agenti, kteří píšou Playwright testy · Testování AI a LLM systémů · 6 let v QA · Playwright, Cypress, k6",
       "btnLinkedIn": "LinkedIn",
       "btnContact": "Napiš mi",
       "btnDownloadCV": "Stáhnout CV"
     },
     "summary": [
-      "Vedu QA a automatizaci testů. Teď mě nejvíc zajímá, jak testovat software, když testy píše AI.",
-      "V Etnetera Core stavím QA Control Center. Je to agentní systém, který si zmapuje webovou aplikaci, navrhne rizika a akceptační kritéria a napíše Playwright testy. Nesleduju, kolik testů prošlo. Sleduju, kolika z nich se dá věřit. Zelený test, který nic nekontroluje, se za úspěšný nepočítá. AI navrhuje, tester rozhoduje, kód měří.",
-      "Vedu QA: strategie testování, standardy kvality, mentoring testerů, reporting kvality a rizik. Automatizuju testy v Playwrightu a TypeScriptu, API i UI, napojené na CI/CD. Dělám výkonnostní a zátěžové testy v k6. A stavím a testuju systémy s AI agenty, kde o důležitých krocích rozhoduje člověk.",
-      "Než jsem přešel do QA, dělal jsem obchod a vedl malou firmu. Domluvím se proto s klienty i s byznysem, nejen s vývojáři."
+      "V testování softwaru se pohybuju šest let. Kromě manuálního testování se většinu času věnuju automatizaci v Playwrightu a Cypressu a výkonnostním testům. Vedu taky lidi. Baví mě pomáhat testerům růst se mnou, učit se nové věci a společně se domlouvat na dobré praxi.",
+      "AI byla přirozený další krok. Všechno, co o testování vím, jsem převedl do práce s AI. Každý den pracuju s Claude Code a GitHub Copilotem a stavím AI agenty, kteří si zmapují aplikaci, navrhnou rizika a scénáře a napíšou Playwright testy. Co z toho jde do projektu, rozhoduju já. Jsem díky tomu mnohem rychlejší a pořád hlídám jednu věc: dá se testům od AI věřit? Zelený test, který nic nekontroluje, se nepočítá.",
+      "Vedu QA: strategie testování, standardy kvality a mentoring testerů. Automatizuju testy v Playwrightu a TypeScriptu (dřív i v Cypressu), API i UI, napojené na CI/CD. Dělám výkonnostní a zátěžové testy v k6. Nastavuju AI v testování tak, aby týmy ověřovaly rychleji a neztratily přitom kontrolu. A testuju i samotné AI funkce a agenty: nedeterministické výstupy, evaly a guardraily.",
+      "Než jsem přešel do QA, dělal jsem obchod a vedl malou firmu. Domluvím se proto s klienty i s byznysem, nejen s vývojáři. Pracuju na dálku z Krkonoš, kde taky vedu náš rodinný penzion. Jestli se váš tým zasekl s testováním nebo chcete nastavit AI, abyste ověřovali rychleji, klidně mi napište."
     ],
     "experience": {
       "title": "Zkušenosti",
@@ -88,12 +88,10 @@
             "Vedl jsem QA tým pro aplikace DODO na doručení ve stejný a další den a odpovídal jsem za bezpečné vydávání nových verzí."
           ],
           "bullets": [
-            "Rozděloval jsem práci a priority v týmu.",
-            "Navrhoval a udržoval jsem automatické testy kritických scénářů.",
-            "Vyhodnocoval jsem výsledky testů a navrhoval zlepšení kvality.",
-            "Udržoval jsem testovací dokumentaci.",
-            "Řešil jsem první linii podpory a incidenty, aby výpadky trvaly co nejkratší dobu.",
-            "Komunikoval jsem přímo s klienty a stakeholdery."
+            "Vedl jsem QA tým a pomáhal testerům růst.",
+            "Stavěl jsem automatizaci testů v Playwrightu a Cypressu pro kritické scénáře.",
+            "Před velkými vydáními jsem dělal výkonnostní testy.",
+            "Řešil jsem incidenty a komunikoval přímo s klienty."
           ],
           "outro": []
         },
@@ -344,7 +342,7 @@
   "meta": {
     "home": {
       "title": "Richard Kousal | QA & Test Automation Lead",
-      "description": "Vedu QA v Etnetera Core. Testování s AI, Playwright, k6 a projekty, na kterých zrovna dělám."
+      "description": "Šest let v testování: Playwright, Cypress, k6, vedení testerů a AI v testování. Články a projekty, na kterých zrovna dělám."
     },
     "articles": {
       "title": "Články | Richard Kousal",
@@ -389,16 +387,16 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "QA & Test Automation Lead · Etnetera Core",
+      "eyebrow": "QA & Test Automation Lead",
       "title": "AI navrhuje, já rozhoduju.",
-      "lead": "Jsem Richard a vedu QA v Etnetera Core. Stavím testování, kde AI napíše kritéria i testy a já říkám, čemu se dá věřit.",
+      "lead": "Jsem Richard a v testování se pohybuju šest let: automatizace v Playwrightu a Cypressu, výkonnostní testy a vedení testerů. Dnes to všechno převádím do práce s AI, takže testy vznikají rychleji a já pořád rozhoduju, čemu se dá věřit.",
       "ctaArticles": "Číst články",
       "ctaProjects": "Na čem dělám"
     },
     "status": {
       "label": "Co se teď děje",
       "now": "teď",
-      "nowValue": "stavím QA Control Center",
+      "nowValue": "pomáhám týmům testovat s AI",
       "nextTalk": "další vystoupení"
     },
     "latest": {

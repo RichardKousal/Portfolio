@@ -17,7 +17,7 @@ test.describe("Portfolio - Navigation", () => {
     await expect(browserContext.page.getByTestId("home-talks")).toContainText("Etnology #6");
     await expect(browserContext.page.getByTestId("home-contact")).toBeVisible();
     await expect(browserContext.page.locator("h1")).toHaveText("AI navrhuje, já rozhoduju.");
-    await expect(browserContext.page.getByTestId("status-line")).toContainText("stavím QA Control Center");
+    await expect(browserContext.page.getByTestId("status-line")).toContainText("pomáhám týmům testovat s AI");
     if (new Date().toISOString().slice(0, 10) <= "2026-10-14") {
       await expect(browserContext.page.getByTestId("status-line")).toContainText("Etnology #6, 14. 10.");
     }
