@@ -34,16 +34,16 @@
   },
   "professional": {
     "hero": {
-      "subtitle": "QA Lead · AI-Driven Test Automation · Testing AI Agents & LLM Systems · Playwright + TypeScript · k6",
+      "subtitle": "QA Lead · AI agents that write Playwright tests · Testing AI & LLM systems · 6 years in QA · Playwright, Cypress, k6",
       "btnLinkedIn": "LinkedIn",
       "btnContact": "Email me",
       "btnDownloadCV": "Download CV"
     },
     "summary": [
-      "I lead QA and test automation. Right now I'm most interested in how to test software when AI writes the tests.",
-      "At Etnetera Core I'm building QA Control Center. It's an agent-based system that maps a web application, proposes risks and acceptance criteria, and writes Playwright tests. I don't track how many tests pass. I track how many of them we can trust. A green test that checks nothing doesn't count as a pass. AI proposes, the tester decides, code measures.",
-      "I lead QA: test strategy, quality standards, mentoring testers, reporting quality and risk. I automate tests in Playwright and TypeScript, API and UI, wired into CI/CD. I run performance and load tests with k6. And I build and test AI-agent systems where a human makes the important calls.",
-      "Before QA I worked in sales and ran a small company. So I'm as comfortable talking to clients and business people as I am to engineers."
+      "I've been in software testing for six years. Apart from manual testing, I've spent most of that time on test automation in Playwright and Cypress, and on performance testing. I also lead people. I like helping testers grow with me, learn new things and agree on good practices together.",
+      "AI was the natural next step. I've taken what I know about testing and brought it into how I work with AI. I work with Claude Code and GitHub Copilot every day and build AI agents that map an application, propose risks and scenarios and write Playwright tests. I decide what goes into the project. It makes me much faster, and I keep checking one thing: can we trust the tests AI wrote? A green test that checks nothing doesn't count.",
+      "I lead QA: test strategy, quality standards and mentoring testers. I automate tests in Playwright and TypeScript (earlier also Cypress), API and UI, in CI/CD. I run performance and load tests with k6. I set up AI in testing so teams can verify faster without losing control. And I test AI features and agents themselves: non-deterministic outputs, evals and guardrails.",
+      "Before QA I worked in sales and ran a small company, so I'm as comfortable with clients and business people as with engineers. I work remotely from the Krkonoše mountains, where I also run our family guesthouse. If your team is stuck with testing, or you want to set up AI to verify faster, feel free to message me."
     ],
     "experience": {
       "title": "Experience",
@@ -88,12 +88,10 @@
             "I led the QA team for DODO's same-day and next-day delivery apps and was responsible for getting releases out safely."
           ],
           "bullets": [
-            "Managed the team's workload and priorities.",
-            "Designed and maintained automated tests for critical scenarios.",
-            "Reviewed test results and proposed quality improvements.",
-            "Kept test documentation up to date.",
-            "Handled first-level support and incidents, so outages were fixed quickly.",
-            "Worked directly with clients and stakeholders."
+            "Led the QA team and helped testers grow.",
+            "Built test automation in Playwright and Cypress for critical flows.",
+            "Ran performance tests before big releases.",
+            "Handled incidents and worked directly with clients."
           ],
           "outro": []
         },
@@ -344,7 +342,7 @@
   "meta": {
     "home": {
       "title": "Richard Kousal | QA & Test Automation Lead",
-      "description": "I lead QA at Etnetera Core. Testing with AI, Playwright, k6 and the projects I'm working on right now."
+      "description": "Six years in testing: Playwright, Cypress, k6, leading testers and AI in testing. Articles and projects I'm working on."
     },
     "articles": {
       "title": "Articles | Richard Kousal",
@@ -389,16 +387,16 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "QA & Test Automation Lead · Etnetera Core",
+      "eyebrow": "QA & Test Automation Lead",
       "title": "AI proposes, I decide.",
-      "lead": "I'm Richard and I lead QA at Etnetera Core. I build testing where AI writes the criteria and the tests, and I say what can be trusted.",
+      "lead": "I'm Richard. I've been in testing for six years: automation in Playwright and Cypress, performance tests and leading testers. Today I bring all of that into my work with AI, so tests get written faster and I still decide what can be trusted.",
       "ctaArticles": "Read articles",
       "ctaProjects": "What I'm working on"
     },
     "status": {
       "label": "What's going on",
       "now": "now",
-      "nowValue": "building QA Control Center",
+      "nowValue": "helping teams test with AI",
       "nextTalk": "next talk"
     },
     "latest": {
