@@ -6,19 +6,9 @@ lang: cs
 type: own
 category: qa-ai
 excerpt: "Pět otázek bez technických slov, nebo rozhovor s AI konfigurátorem. AI se jen vyptá a vyplní formulář, test složí ze šablon generátor a zadavatel dostane zprávu, kterou může poslat klientovi."
-status: draft
+status: published
 tags: [AI-driven QA, zátěžové testy, performance testing, QA proces]
 ---
-
-> **❓ Ověřit (autor), před publikací smazat:**
-> 1. Post k článku vyšel 1. 12. 2026, článek nese datum 7. 12. Po vydání doplnit odkaz na článek do prvního komentáře pod postem.
-> 2. Konfigurátor jsme ověřili dvěma generálkami metodou Wizard of Oz, obě role v nich hrála AI. Kolo se skutečným netechnickým člověkem bylo v plánu. Proběhlo už? Pokud ano, doplním to. Teď to v textu přiznávám jako hranici.
-> 3. Vede rozhovor s konfigurátorem projektová manažerka sama, nebo ho za ni pouští tester? Podle podkladů dnes cesta běží tak, že zadavatel založí úkol a tester spustí konfigurátor. Text píšu tak, aby platil v obou případech.
-> 4. Otázky z úkolu uvádím jen v próze a ty z postu, k nim „kde aplikace běží“ a otázku na vznik záznamu. Stačí to, nebo je i to moc detailu?
-> 5. Souhlas s produkcí: podle poznámek k samoobsluze je pojistka v kódu hotová, ale chráněné nastavení v CI (jen vlastník prostředí smí povolit produkci) zbývalo doklikat. Je hotové? Pokud ne, nechávám formulaci „patří vlastníkovi“ bez tvrzení, že to systém vynucuje.
-> 6. Čištění záznamu: rekordér záznam vyčistí hned, ručně pořízený záznam (F12 → Save all as HAR) čistí QA nástrojem. Zdroje se liší v tom, kdy: návod pro zadavatele říká „pošlete do úkolu a napište, že není vyčištěný, QA ho vyčistí“, šablona úkolu chce vyčistit před odesláním. Věta v textu („před dalším použitím“) platí v obou případech. Sjednotit návod a šablonu?
-> 7. Přehled „kdo co dělá“ v úvodu jsem po čtenářském testu sestavil jen z textu článku. Sedí? Pokud konfigurátor pouští tester (otázka 3), upravím řádek u zadavatele.
-> 8. V textu jsem po čtenářském testu sjednotil slova: „záznam“ znamená jen objednávku nebo e-mail v systému, proklikání procesu je „nahrávka“. Generálky jsou v textu „zkoušky“.
 
 Zátěžový test u nás v Etneteře si objedná i projektová manažerka. Nepotřebuje k tomu vědět, co je souběžný uživatel nebo percentil odezvy. Stačí jí vědět, co chce ověřit a kolik provozu web má zvládnout. Zbytek dělá rámec pro zátěžové testy, který stavím v týmu Etnetera Core.
 

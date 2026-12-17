@@ -6,11 +6,9 @@ lang: cs
 type: own
 category: qa-ai
 excerpt: "Co je QA Brain, s čím pomáhá testerům a jak z naší QA wiki vznikl katalog 157 pravidel se stálými ID, podle kterých pracují lidé i AI agenti."
-status: draft
+status: published
 tags: [AI-driven QA, QA Brain, Playwright, QA proces]
 ---
-
-> **❓ Ověřit (autor), před publikací smazat:** (1) Smí článek o QA Brainu vyjít na osobním webu dřív, než o něm Etnetera řekne něco oficiálně? Strategie doporučuje dát ho přečíst Tereze. (2) Výčet konektorů (Jira, Confluence, Figma, Testmo, Azure DevOps) veřejně ano? (3) Původní „snížit ji potichu nemůže“ text teď vykládá tak, že projekt smí závažnost snížit jen výjimkou s důvodem a datem vypršení. Sedí to?
 
 Naši QA wiki skoro nikdo nečetl. Byly v ní standardy, checklisty a postupy, které někdo kdysi pečlivě sepsal. Jenže to byla próza a nedalo se na ni odkázat v code review ani změřit, jestli ji projekt dodržuje. Když se něco změnilo, nikdo nevěděl, kterých projektů se to týká.
 

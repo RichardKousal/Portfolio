@@ -6,11 +6,9 @@ lang: cs
 type: own
 category: qa-ai
 excerpt: "Agent qa-risk z QA Brainu hledá místa v aplikaci, kde by chyba bolela nejvíc, a ptá se, jestli bychom se o ní dozvěděli včas. Jak jsme ověřovali, že jeho registr rizik nevymýšlí, a co zatím nefunguje."
-status: draft
+status: published
 tags: [AI-driven QA, QA Brain, registr rizik, analýza rizik]
 ---
-
-> **❓ Ověřit (autor), před publikací smazat:** (1) „Zhruba rok stará verze“ = tag v2.1.0 porovnaný s opravami za následujících 12 měsíců, sedí formulace? (2) „Co z návrhu se udělá, rozhoduje tester“ sedí? (3) Smí se veřejně říct, že registr vznikl nad klientským kódem? Dát přečíst Tereze. Týká se to i čísel 16 z 18 a druhého běhu (4 nová tvrzení, 3 ztracené nálezy). (4) Úspěšnost na opravách e-shopu (6 přesně, 3 jako scénář, 7 minuto ze 16) a tři příklady minutých druhů chyb veřejně ano? V postu nejsou. (5) Vysvětlivka u „uloženého HTML“ (kód, který aplikace uloží a ukáže dalším lidem) je doplněná kvůli čtivosti, sedí? (6) Je šest opravených z devíti tvrzení o chybě totéž šest, které agent „předpověděl přesně“ mezi šestnácti opravami? Čtenáře dvě šestky mátly. Pokud ano, stojí za to to v textu říct. (7) Byli tři nezávislí ověřovatelé u klientské aplikace lidé, nebo AI? Čtenáři „jiný model“ nezní jako nezávislé ověření. (8) Sedí další vysvětlivky doplněné kvůli čtivosti: token pro obnovu hesla (klíč, se kterým jde účtu nastavit nové heslo), stahování z adresy od uživatele (server stáhne i data, ke kterým útočník sám nemá přístup), přehnané vs. vymyšlené tvrzení a „kontroly po nasazení“ (rychlé ověření, že nová verze v provozu funguje)?
 
 Když přebírám nový projekt, první otázka pro mě není, kolik má testů. Ptám se: kdyby se tady něco rozbilo, dozvíme se to včas? Počet testů na to neodpoví. Projekt může mít spoustu testů na místa, kde chyba nikoho nebolí, a žádný na platbu.
 

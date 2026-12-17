@@ -6,17 +6,9 @@ lang: cs
 type: own
 category: qa-ai
 excerpt: "Než tester napíše první test, potřebuje vědět, co web vůbec umí. Mapa aplikace v QA Control Center rozloží web na funkce a tester z nich vybere, co se bude testovat."
-status: draft
+status: published
 tags: [AI-driven QA, mapa aplikace, test design, QA Control Center]
 ---
-
-> **❓ Ověřit (autor), před publikací smazat:**
-> 1. Post k článku vyšel 10. 11. 2026, článek nese datum 7. 12. Po vydání doplnit odkaz na článek do prvního komentáře pod postem.
-> 2. Richard potvrdí, že čísla platí: 23 z 27 funkcí proti referenčnímu seznamu, dva průchody po sobě se shodnou strukturou, 120 stránek zhruba za 3 minuty. Jde o měření ze září 2026 na jednom klientském webu. Pozor na původ seznamu: podle měřicí poznámky fakta sesbíral AI agent a seznam posoudil Fable „za Richarda“, přehled schopností ho přitom nazývá „lidský zlatý standard“. V textu proto stojí „referenční seznam funkcí, které by na webu chtěl vidět tester“. Napsat „seznam, který ručně sepsal člověk“, jde jen tehdy, když jsi ho sám prošel a potvrdil.
-> 3. Přihlášení jsem 3. 12. upravil podle BAL-MAPA-OCHRANY (30. 11.): procházení za přihlášením s nastaveným přihlášením projektu a vynecháním odkazů, které odhlašují nebo mění účet, spouštění z dashboardu zatím chybí. Ostatní hranice (desktop a čeština, prvky bez vlastní adresy, porovnání dvou map, míchání sousedních funkcí) jsem v repu jako vyřešené nenašel. Platí?
-> 4. Mapa dnes u funkcí ukazuje i stav „zbývá ověřit“ a odkaz na testovací plán, který funkci dokládá. Vazby mezi funkcí a důkazem ale zatím vznikají ručním auditem a obecný editor pro ně není hotový. V textu to proto vynechávám. Chceš to zmínit?
-> 5. Seznam funkcí, které e-shop podle mapy „obvykle mívá“, jsem vzal z analýzy mapy. Sedí na to, co je dnes v nastavení?
-> 6. Větu „Volně klikajícího AI agenta po produkci klienta jsme zamítli už dřív“ jsem po čtenářském testu vypustil. Čtenář nevěděl kdy a proč a působila jako odkaz na předchozí díl. Chceš ji vrátit i s důvodem?
 
 Než tester napíše první test, musí vědět, co na webu vůbec je. Na novém projektu to obvykle znamená proklikat web a sepsat si do tabulky, co kde je. Mapa aplikace v QA Control Center projde web za něj, rozloží ho na funkce a tester pak rozhoduje, které z nich se budou testovat. **Na webu, kde jsme ji měřili, našla 23 z 27 funkcí, které by tam chtěl vidět tester.**
 
