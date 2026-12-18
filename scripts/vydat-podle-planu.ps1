@@ -33,7 +33,8 @@ foreach ($r in Get-Content (Join-Path $PSScriptRoot 'plan-vydani.txt') -Encoding
   foreach ($s in $rest) {
     $md = Join-Path $Repo "content/articles/$s.md"
     if (-not (Test-Path $md)) { $slugy += $s; continue }   # chybějící soubor nahlásí vydat-clanky.ps1
-    if ((Get-Content $md -Encoding utf8 -TotalCount 30) -notmatch '^status:\s*published') { $slugy += $s }
+    # Select-String -Quiet: true, když některý řádek frontmatteru je status: published. (Dřív -notmatch nad polem řádků vracel vždy něco, takže se znovu vydávaly i vydané články.)
+    if (-not (Get-Content $md -Encoding utf8 -TotalCount 30 | Select-String -Pattern '^status:\s*published' -Quiet)) { $slugy += $s }
   }
 }
 "=== $(Get-Date -Format s) datum=$Datum nanecisto=$Nanecisto slugy=$($slugy -join ' ')" | Out-File $log -Encoding utf8
